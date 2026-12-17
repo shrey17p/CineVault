@@ -17,14 +17,7 @@ export function Header({ theme, onToggleTheme }: HeaderProps) {
               isDark ? 'text-white' : 'text-black'
             }`}
           >
-            CINE
-          </span>
-          <span
-            className={`text-[15px] font-light tracking-[0.12em] uppercase ${
-              isDark ? 'text-white/80' : 'text-black'
-            }`}
-          >
-            VAULT
+            CINEVAULT
           </span>
         </div>
         <span
