@@ -31,7 +31,7 @@ export function App() {
       const saved = window.localStorage.getItem('cinevault-theme')
       if (saved === 'dark' || saved === 'light') return saved
     }
-    return 'light'
+    return 'dark'
   })
   const isDark = theme === 'dark'
 
