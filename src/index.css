@@ -10,9 +10,26 @@
     padding: 0;
     overflow: hidden;
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #07070c;
+    color: #f5f5f5;
+    touch-action: none;
+    -webkit-tap-highlight-color: transparent;
+    overscroll-behavior: none;
+  }
+
+  html[data-theme='light'],
+  html[data-theme='light'] body {
     background-color: #f0f0f0;
     color: #111111;
-    touch-action: none;
+  }
+
+  /* Use the dynamic viewport on mobile so browser chrome doesn't clip the UI */
+  @supports (height: 100dvh) {
+    html,
+    body,
+    #root {
+      height: 100dvh;
+    }
   }
 }
 
@@ -37,6 +54,14 @@
 }
 .custom-scrollbar::-webkit-scrollbar-thumb:hover {
   background: rgba(0, 0, 0, 0.32);
+}
+
+html[data-theme='dark'] .custom-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+html[data-theme='dark'] .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.36);
 }
 
 .no-scrollbar::-webkit-scrollbar {

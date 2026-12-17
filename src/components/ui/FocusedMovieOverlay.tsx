@@ -188,7 +188,7 @@ export function FocusedMovieOverlay({
         animate={{ opacity: 1, x: 0 }}
         exit={{ opacity: 0, x: 14 }}
         transition={{ type: 'spring', stiffness: 360, damping: 32, delay: 0.05 }}
-        className="pointer-events-auto custom-scrollbar absolute inset-x-4 bottom-20 max-h-[48vh] overflow-y-auto pl-1 pr-2 sm:inset-x-6 sm:bottom-24 md:inset-x-auto md:bottom-auto md:left-[47%] md:right-14 md:top-1/2 md:max-h-[82vh] md:-translate-y-1/2"
+        className="pointer-events-auto custom-scrollbar absolute inset-x-3 bottom-[calc(5.25rem+env(safe-area-inset-bottom))] max-h-[52vh] overflow-y-auto overscroll-contain pb-4 pl-1 pr-2 sm:inset-x-6 sm:bottom-[calc(6rem+env(safe-area-inset-bottom))] md:inset-x-auto md:bottom-auto md:left-[47%] md:right-14 md:top-1/2 md:max-h-[82vh] md:-translate-y-1/2"
       >
         <button
           onClick={onClose}
@@ -249,7 +249,7 @@ export function FocusedMovieOverlay({
 
         {/* Title & Director / Cast / Genres */}
         <h1
-          className={`mt-3 font-display text-3xl font-extrabold tracking-tight sm:text-4xl lg:text-[44px] leading-[1.06] ${
+          className={`mt-3 font-display text-2xl font-extrabold leading-[1.06] tracking-tight sm:text-4xl lg:text-[44px] ${
             isDark ? 'text-white' : 'text-neutral-950'
           }`}
         >

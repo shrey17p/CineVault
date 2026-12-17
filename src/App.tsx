@@ -39,6 +39,7 @@ export function App() {
     setTheme((prev) => {
       const next = prev === 'dark' ? 'light' : 'dark'
       window.localStorage.setItem('cinevault-theme', next)
+      document.documentElement.dataset.theme = next
       return next
     })
   }, [])
@@ -377,7 +378,7 @@ export function App() {
 
   return (
     <div
-      className={`relative h-screen w-screen overflow-hidden transition-colors duration-300 ${
+      className={`relative h-full w-full overflow-hidden transition-colors duration-300 ${
         isDark ? 'bg-[#07070c]' : 'bg-[#f0f0f0]'
       }`}
     >

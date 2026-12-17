@@ -141,10 +141,9 @@ export function MiniMap({
   return (
     <div
       ref={containerRef}
+      className="fixed bottom-[calc(5.5rem+env(safe-area-inset-bottom))] right-[2vw] md:bottom-[2vh]"
       style={{
         position: 'fixed',
-        bottom: '2vh',
-        right: '2vw',
         width: `${mapWidthPercent}vw`,
         aspectRatio: String(aspectRatio),
         background: 'rgba(0,0,0,0.45)',

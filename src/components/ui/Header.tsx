@@ -9,7 +9,7 @@ export function Header({ theme, onToggleTheme }: HeaderProps) {
   const isDark = theme === 'dark'
 
   return (
-    <header className="site-header fixed inset-x-0 top-0 z-50 flex items-center justify-between px-4 py-3.5 sm:px-8 sm:py-5 pointer-events-none">
+    <header className="site-header pointer-events-none fixed inset-x-0 top-0 z-50 flex items-center justify-between px-4 pb-3.5 pt-[calc(0.875rem+env(safe-area-inset-top))] sm:px-8 sm:pb-5 sm:pt-[calc(1.25rem+env(safe-area-inset-top))]">
       <div className="pointer-events-auto flex flex-col">
         <div className="flex items-center gap-1.5">
           <span

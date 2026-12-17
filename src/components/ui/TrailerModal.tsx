@@ -214,6 +214,7 @@ export function TrailerModal({ movie, onClose }: TrailerModalProps) {
         transition={{ type: 'spring', stiffness: 380, damping: 30 }}
         onClick={(e) => e.stopPropagation()}
         className="relative w-full max-w-4xl"
+        style={{ maxWidth: 'min(56rem, calc((100dvh - 10rem) * 16 / 9))' }}
       >
         {/* Reactive screen-edge ambient bleed */}
         <motion.div
