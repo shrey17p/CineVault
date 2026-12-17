@@ -147,7 +147,9 @@ export function MovieTile({
     } else {
       const isDesktop = window.innerWidth >= 768
       const leftOffset = isDesktop ? 2.0 : 0
-      const topOffset = isDesktop ? 0 : -1.1
+      // +Y is up in the scene: keep the focused cover in the upper area on phones
+      // so it isn't hidden behind the details sheet.
+      const topOffset = isDesktop ? 0 : 1.8
       const rawX = animatedPos.current.x + rigState.current.x
       const rawY = animatedPos.current.y + rigState.current.y
       const currentX = canWrap ? wrapCoord(rawX, wrapWidth) : rawX

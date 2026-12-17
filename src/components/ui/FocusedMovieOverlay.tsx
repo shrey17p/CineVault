@@ -188,7 +188,7 @@ export function FocusedMovieOverlay({
         animate={{ opacity: 1, x: 0 }}
         exit={{ opacity: 0, x: 14 }}
         transition={{ type: 'spring', stiffness: 360, damping: 32, delay: 0.05 }}
-        className="pointer-events-auto custom-scrollbar absolute inset-x-3 bottom-[calc(5.25rem+env(safe-area-inset-bottom))] max-h-[52vh] overflow-y-auto overscroll-contain pb-4 pl-1 pr-2 sm:inset-x-6 sm:bottom-[calc(6rem+env(safe-area-inset-bottom))] md:inset-x-auto md:bottom-auto md:left-[47%] md:right-14 md:top-1/2 md:max-h-[82vh] md:-translate-y-1/2"
+        className="pointer-events-auto custom-scrollbar absolute inset-x-3 bottom-[calc(5.25rem+env(safe-area-inset-bottom))] max-h-[48vh] overflow-y-auto overscroll-contain pb-4 pl-1 pr-2 sm:inset-x-6 sm:bottom-[calc(6rem+env(safe-area-inset-bottom))] md:inset-x-auto md:bottom-auto md:left-[47%] md:right-14 md:top-1/2 md:max-h-[82vh] md:-translate-y-1/2"
       >
         <button
           onClick={onClose}
